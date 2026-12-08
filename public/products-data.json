@@ -1,5 +1,223 @@
 [
   {
+    "id": "30arabescato",
+    "name": "ARABESCATO",
+    "order": 30,
+    "folderName": "30Arabescato",
+    "thumbnailImage": "/products/30Arabescato/Arabescato.jpg",
+    "detailImages": [
+      "/products/30Arabescato/Arabescato RENDER 1.jpg",
+      "/products/30Arabescato/Arabescato RENDER 2.jpg",
+      "/products/30Arabescato/Arabescato RENDER 3.jpg",
+      "/products/30Arabescato/Arabescato RENDER 4.jpg",
+      "/products/30Arabescato/Arabescato RENDER 5.jpg",
+      "/products/30Arabescato/Arabescato RENDER 1 MOBILE.jpg",
+      "/products/30Arabescato/Arabescato RENDER 2 MOBILE.jpg",
+      "/products/30Arabescato/Arabescato RENDER 3 MOBILE.jpg",
+      "/products/30Arabescato/Arabescato RENDER 4 MOBILE.jpg",
+      "/products/30Arabescato/Arabescato RENDER 5 MOBILE.jpg",
+      "/products/30Arabescato/Arabescato RENDER 6 MOBILE.jpg",
+      "/products/30Arabescato/Arabescato.jpg"
+    ],
+    "renderImages": [
+      "/products/30Arabescato/Arabescato RENDER 1.jpg",
+      "/products/30Arabescato/Arabescato RENDER 2.jpg",
+      "/products/30Arabescato/Arabescato RENDER 3.jpg",
+      "/products/30Arabescato/Arabescato RENDER 4.jpg",
+      "/products/30Arabescato/Arabescato RENDER 5.jpg"
+    ],
+    "renderImagesMobile": [
+      "/products/30Arabescato/Arabescato RENDER 1 MOBILE.jpg",
+      "/products/30Arabescato/Arabescato RENDER 2 MOBILE.jpg",
+      "/products/30Arabescato/Arabescato RENDER 3 MOBILE.jpg",
+      "/products/30Arabescato/Arabescato RENDER 4 MOBILE.jpg",
+      "/products/30Arabescato/Arabescato RENDER 5 MOBILE.jpg",
+      "/products/30Arabescato/Arabescato RENDER 6 MOBILE.jpg"
+    ],
+    "nonRenderImages": [
+      "/products/30Arabescato/Arabescato.jpg"
+    ],
+    "description": "Blanco atravesado por una veta gris densa y ramificada de alto contraste. Ficha Técnica: Aplicaciones: Mesadas de Baño, Mesadas de Cocina, Pisos y Revestimientos Colores: Blanco con veta gris de alto contraste Interior / Exterior: Exterior, Interior Tipo de Material: Ultracompacto Terminación Superficial: Natural",
+    "category": "12mm"
+  },
+  {
+    "id": "31marsala-breccia",
+    "name": "MARSALA BRECCIA",
+    "order": 31,
+    "folderName": "31Marsala Breccia",
+    "thumbnailImage": "/products/31Marsala Breccia/Marsala Breccia.jpg",
+    "detailImages": [
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 1.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 2.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 3.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 4.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 5.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 6.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RACK.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 1 MOBILE.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 2 MOBILE.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 3 MOBILE.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 4 MOBILE.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 5 MOBILE.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 6 MOBILE.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 7 MOBILE.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia.jpg"
+    ],
+    "renderImages": [
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 1.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 2.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 3.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 4.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 5.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 6.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RACK.jpg"
+    ],
+    "renderImagesMobile": [
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 1 MOBILE.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 2 MOBILE.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 3 MOBILE.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 4 MOBILE.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 5 MOBILE.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 6 MOBILE.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RENDER 7 MOBILE.jpg",
+      "/products/31Marsala Breccia/Marsala Breccia RACK.jpg"
+    ],
+    "nonRenderImages": [
+      "/products/31Marsala Breccia/Marsala Breccia.jpg"
+    ],
+    "description": "Fragmentos angulosos sobre una matriz oscura, separados por vetas bordó y terracota. Ficha Técnica: Aplicaciones: Mesadas de Baño, Mesadas de Cocina, Pisos y Revestimientos Colores: Rojo bordó y terracota sobre fondo oscuro Interior / Exterior: Exterior, Interior Tipo de Material: Ultracompacto Terminación Superficial: Natural",
+    "category": "12mm"
+  },
+  {
+    "id": "32rosso-levanto",
+    "name": "ROSSO LEVANTO",
+    "order": 32,
+    "folderName": "32Rosso Levanto",
+    "thumbnailImage": "/products/32Rosso Levanto/Rosso Levanto.jpg",
+    "detailImages": [
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 1.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 2.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 3.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 4.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 5.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RACK.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 1 MOBILE.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 2 MOBILE.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 3 MOBILE.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 4 MOBILE.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 5 MOBILE.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto.jpg"
+    ],
+    "renderImages": [
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 1.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 2.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 3.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 4.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 5.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RACK.jpg"
+    ],
+    "renderImagesMobile": [
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 1 MOBILE.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 2 MOBILE.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 3 MOBILE.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 4 MOBILE.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RENDER 5 MOBILE.jpg",
+      "/products/32Rosso Levanto/Rosso Levanto RACK.jpg"
+    ],
+    "nonRenderImages": [
+      "/products/32Rosso Levanto/Rosso Levanto.jpg"
+    ],
+    "description": "Brecha roja profunda, con fragmentos angulosos separados por vetas claras. Ficha Técnica: Aplicaciones: Mesadas de Baño, Mesadas de Cocina, Pisos y Revestimientos Colores: Rojo profundo con vetas claras Interior / Exterior: Exterior, Interior Tipo de Material: Ultracompacto Terminación Superficial: Pulido",
+    "category": "12mm"
+  },
+  {
+    "id": "33vietra",
+    "name": "VIETRA",
+    "order": 33,
+    "folderName": "33Vietra",
+    "thumbnailImage": "/products/33Vietra/Vietra.jpg",
+    "detailImages": [
+      "/products/33Vietra/Vietra RENDER 1.jpg",
+      "/products/33Vietra/Vietra RENDER 2.jpg",
+      "/products/33Vietra/Vietra RENDER 3.jpg",
+      "/products/33Vietra/Vietra RENDER 4.jpg",
+      "/products/33Vietra/Vietra RENDER 5.jpg",
+      "/products/33Vietra/Vietra RACK.jpg",
+      "/products/33Vietra/Vietra RENDER 1 MOBILE.jpg",
+      "/products/33Vietra/Vietra RENDER 2 MOBILE.jpg",
+      "/products/33Vietra/Vietra RENDER 3 MOBILE.jpg",
+      "/products/33Vietra/Vietra RENDER 4 MOBILE.jpg",
+      "/products/33Vietra/Vietra RENDER 5 MOBILE.jpg",
+      "/products/33Vietra/Vietra RENDER 6 MOBILE.jpg",
+      "/products/33Vietra/Vietra RENDER 7 MOBILE.jpg",
+      "/products/33Vietra/Vietra.jpg"
+    ],
+    "renderImages": [
+      "/products/33Vietra/Vietra RENDER 1.jpg",
+      "/products/33Vietra/Vietra RENDER 2.jpg",
+      "/products/33Vietra/Vietra RENDER 3.jpg",
+      "/products/33Vietra/Vietra RENDER 4.jpg",
+      "/products/33Vietra/Vietra RENDER 5.jpg",
+      "/products/33Vietra/Vietra RACK.jpg"
+    ],
+    "renderImagesMobile": [
+      "/products/33Vietra/Vietra RENDER 1 MOBILE.jpg",
+      "/products/33Vietra/Vietra RENDER 2 MOBILE.jpg",
+      "/products/33Vietra/Vietra RENDER 3 MOBILE.jpg",
+      "/products/33Vietra/Vietra RENDER 4 MOBILE.jpg",
+      "/products/33Vietra/Vietra RENDER 5 MOBILE.jpg",
+      "/products/33Vietra/Vietra RENDER 6 MOBILE.jpg",
+      "/products/33Vietra/Vietra RENDER 7 MOBILE.jpg",
+      "/products/33Vietra/Vietra RACK.jpg"
+    ],
+    "nonRenderImages": [
+      "/products/33Vietra/Vietra.jpg"
+    ],
+    "description": "Bandas sinuosas en verde jade y azul tormenta, con cuarzo claro y óxido dorado. Ficha Técnica: Aplicaciones: Mesadas de Baño, Mesadas de Cocina, Pisos y Revestimientos Colores: Verde jade y azul con óxido dorado Interior / Exterior: Exterior, Interior Tipo de Material: Ultracompacto Terminación Superficial: Pulido (Veta Pasante)",
+    "category": "12mm"
+  },
+  {
+    "id": "34marambia",
+    "name": "MARAMBIA",
+    "order": 34,
+    "folderName": "34Marambia",
+    "thumbnailImage": "/products/34Marambia/Marambia.jpg",
+    "detailImages": [
+      "/products/34Marambia/Marambia RENDER 1.jpg",
+      "/products/34Marambia/Marambia RENDER 2.jpg",
+      "/products/34Marambia/Marambia RENDER 3.jpg",
+      "/products/34Marambia/Marambia RENDER 4.jpg",
+      "/products/34Marambia/Marambia RENDER 5.jpg",
+      "/products/34Marambia/Marambia RENDER 1 MOBILE.jpg",
+      "/products/34Marambia/Marambia RENDER 2 MOBILE.jpg",
+      "/products/34Marambia/Marambia RENDER 3 MOBILE.jpg",
+      "/products/34Marambia/Marambia RENDER 4 MOBILE.jpg",
+      "/products/34Marambia/Marambia RENDER 5 MOBILE.jpg",
+      "/products/34Marambia/Marambia RENDER 6 MOBILE.jpg",
+      "/products/34Marambia/Marambia.jpg"
+    ],
+    "renderImages": [
+      "/products/34Marambia/Marambia RENDER 1.jpg",
+      "/products/34Marambia/Marambia RENDER 2.jpg",
+      "/products/34Marambia/Marambia RENDER 3.jpg",
+      "/products/34Marambia/Marambia RENDER 4.jpg",
+      "/products/34Marambia/Marambia RENDER 5.jpg"
+    ],
+    "renderImagesMobile": [
+      "/products/34Marambia/Marambia RENDER 1 MOBILE.jpg",
+      "/products/34Marambia/Marambia RENDER 2 MOBILE.jpg",
+      "/products/34Marambia/Marambia RENDER 3 MOBILE.jpg",
+      "/products/34Marambia/Marambia RENDER 4 MOBILE.jpg",
+      "/products/34Marambia/Marambia RENDER 5 MOBILE.jpg",
+      "/products/34Marambia/Marambia RENDER 6 MOBILE.jpg"
+    ],
+    "nonRenderImages": [
+      "/products/34Marambia/Marambia.jpg"
+    ],
+    "description": "Blanco granítico moteado, con grafismo gris y marrón disperso sobre fondo claro. Ficha Técnica: Aplicaciones: Mesadas de Baño, Mesadas de Cocina, Pisos y Revestimientos Colores: Blanco con grafismo gris y marrón Interior / Exterior: Exterior, Interior Tipo de Material: Ultracompacto Terminación Superficial: Natural",
+    "category": "12mm"
+  },
+  {
     "id": "28marfilo",
     "name": "MARFILO",
     "order": 28,

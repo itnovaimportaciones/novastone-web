@@ -8,6 +8,11 @@ export const COLLECTION_PRODUCT_MAP = {
     'BVLGARI BLACK'
   ],
   '12mm': [
+    'ARABESCATO',
+    'MARSALA BRECCIA',
+    'ROSSO LEVANTO',
+    'VIETRA',
+    'MARAMBIA',
     'ATYs GREY',
     'AUTUMN MAPLE',
     'BEIGE STONE',
@@ -33,6 +38,7 @@ export const COLLECTION_PRODUCT_MAP = {
     'NERO PORTORO'
   ],
   'full-body': [
+    'VIETRA',
     'BVLGARI BLACK',
     'LAURENT',
     'LOUISKIN',
