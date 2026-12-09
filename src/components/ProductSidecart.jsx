@@ -11,10 +11,6 @@ import * as ga4 from '../lib/googleAnalytics';
 
 const WHATSAPP_PHONE = '5491124800421';
 
-// Mismo breakpoint que el resto del sitio. Se elige el set de renders por
-// viewport (como el hero en App.jsx) para que el navegador baje sólo uno.
-const RENDERS_MOBILE_QUERY = '(max-width: 768px)';
-
 const rotateImageIfPortrait = (src) =>
   new Promise((resolve) => {
     const img = new Image();
@@ -79,9 +75,6 @@ const ProductSidecart = ({ product, products = [], isOpen, onClose, onSelect }) 
   const [moodboardPreviewImages, setMoodboardPreviewImages] = useState([]);
   const [isSlabLightboxOpen, setIsSlabLightboxOpen] = useState(false);
   const [canHoverSlabPreview, setCanHoverSlabPreview] = useState(false);
-  const [esMobile, setEsMobile] = useState(
-    () => typeof window !== 'undefined' && window.matchMedia(RENDERS_MOBILE_QUERY).matches
-  );
   const [isSlabPreviewHovering, setIsSlabPreviewHovering] = useState(false);
   const [slabPreviewOffset, setSlabPreviewOffset] = useState({ x: 0, y: 0 });
   const [isLightboxLensVisible, setIsLightboxLensVisible] = useState(false);
@@ -145,14 +138,6 @@ const ProductSidecart = ({ product, products = [], isOpen, onClose, onSelect }) 
     return () => media.removeEventListener('change', sync);
   }, []);
 
-  useEffect(() => {
-    const mq = window.matchMedia(RENDERS_MOBILE_QUERY);
-    const sync = () => setEsMobile(mq.matches);
-    sync();
-    mq.addEventListener('change', sync);
-    return () => mq.removeEventListener('change', sync);
-  }, []);
-
   // Prevent body scroll when sidecart is open
   useEffect(() => {
     if (isOpen) {
@@ -168,11 +153,7 @@ const ProductSidecart = ({ product, products = [], isOpen, onClose, onSelect }) 
   const safeProduct = product || {};
   const detailImages = safeProduct.detailImages || [];
   const nonRenderImages = safeProduct.nonRenderImages || [];
-  // En mobile, los verticales si el producto los tiene; si no, los de siempre.
-  const renderImages =
-    esMobile && safeProduct.renderImagesMobile?.length > 0
-      ? safeProduct.renderImagesMobile
-      : safeProduct.renderImages || [];
+  const renderImages = safeProduct.renderImages || [];
   const normalizeKey = (value = '') =>
     value
       .toLowerCase()
@@ -190,7 +171,7 @@ const ProductSidecart = ({ product, products = [], isOpen, onClose, onSelect }) 
   const textureImage =
     findImage(detailImages, [baseKey]) || nonRenderImages[0] || detailImages[0];
   const renderImage =
-    findImage(renderImages, [`${baseKey} render`]) || renderImages[0];
+    findImage(detailImages, [`${baseKey} render`]) || renderImages[0];
   const fullBodyImage = findImage(detailImages, [
     `${baseKey} full body`,
     `${baseKey} fullbody`
